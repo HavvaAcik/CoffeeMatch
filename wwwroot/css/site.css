@@ -1,0 +1,60 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+/* Kahve Temasý Özel Renkleri */
+:root {
+    --dark-coffee: #3C2A21;
+    --medium-coffee: #5F4435;
+    --latte: #E5E5CB;
+    --cream: #F5F5F5;
+}
+
+body {
+    background-color: var(--cream);
+    color: var(--dark-coffee);
+}
+
+.card {
+    border: none;
+    border-radius: 15px;
+}
+
+.btn-coffee {
+    background-color: var(--medium-coffee);
+    color: white;
+    border-radius: 25px;
+    padding: 10px 30px;
+    transition: 0.3s;
+}
+
+    .btn-coffee:hover {
+        background-color: var(--dark-coffee);
+        color: var(--latte);
+    }
+
+.text-coffee {
+    color: var(--dark-coffee);
+}
+
+.bg-coffee-light {
+    background-color: var(--latte);
+}

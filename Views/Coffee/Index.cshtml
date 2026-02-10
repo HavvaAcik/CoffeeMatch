@@ -1,0 +1,31 @@
+﻿@{
+    ViewData["Title"] = "Kahve Keşfi";
+}
+
+<div class="container mt-5">
+    <div class="text-center mb-5">
+        <h1 class="display-3 fw-bold text-coffee">☕ CoffeeMatch</h1>
+        <p class="fs-4 italic">Ruhuna en uygun aromayı bulma vakti...</p>
+    </div>
+
+    <div class="row justify-content-center">
+        <div class="col-md-5">
+            <div class="card shadow-lg p-4 bg-coffee-light">
+                <form asp-action="Result" method="post">
+                    <div class="mb-4 text-center">
+                        <i class="fas fa-coffee fa-3x mb-3 text-coffee"></i>
+                        <label class="form-label d-block fw-bold fs-5">Kahveni nasıl hayal edersin?</label>
+                        <select name="sutluMu" class="form-select form-select-lg border-0 shadow-sm">
+                            <option value="true">Sütlü ve Yumuşak (Latte/Cappuccino)</option>
+                            <option value="false">Sade ve Karakterli (Espresso/Americano)</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn btn-coffee w-100 fs-5 shadow">
+                        Eşleşmeyi Başlat
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

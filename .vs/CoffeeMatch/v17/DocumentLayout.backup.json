@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\acikh\\source\\repos\\CoffeeMatch\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8D47FF9F-E03E-44BA-84C0-55E8B95A624A}|CoffeeMatch.csproj|c:\\users\\acikh\\source\\repos\\coffeematch\\controllers\\coffeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D47FF9F-E03E-44BA-84C0-55E8B95A624A}|CoffeeMatch.csproj|solutionrelative:controllers\\coffeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D47FF9F-E03E-44BA-84C0-55E8B95A624A}|CoffeeMatch.csproj|c:\\users\\acikh\\source\\repos\\coffeematch\\views\\coffee\\result.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8D47FF9F-E03E-44BA-84C0-55E8B95A624A}|CoffeeMatch.csproj|solutionrelative:views\\coffee\\result.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D47FF9F-E03E-44BA-84C0-55E8B95A624A}|CoffeeMatch.csproj|c:\\users\\acikh\\source\\repos\\coffeematch\\views\\coffee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8D47FF9F-E03E-44BA-84C0-55E8B95A624A}|CoffeeMatch.csproj|solutionrelative:views\\coffee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D47FF9F-E03E-44BA-84C0-55E8B95A624A}|CoffeeMatch.csproj|c:\\users\\acikh\\source\\repos\\coffeematch\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{8D47FF9F-E03E-44BA-84C0-55E8B95A624A}|CoffeeMatch.csproj|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D47FF9F-E03E-44BA-84C0-55E8B95A624A}|CoffeeMatch.csproj|c:\\users\\acikh\\source\\repos\\coffeematch\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D47FF9F-E03E-44BA-84C0-55E8B95A624A}|CoffeeMatch.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D47FF9F-E03E-44BA-84C0-55E8B95A624A}|CoffeeMatch.csproj|c:\\users\\acikh\\source\\repos\\coffeematch\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8D47FF9F-E03E-44BA-84C0-55E8B95A624A}|CoffeeMatch.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D47FF9F-E03E-44BA-84C0-55E8B95A624A}|CoffeeMatch.csproj|c:\\users\\acikh\\source\\repos\\coffeematch\\models\\coffee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D47FF9F-E03E-44BA-84C0-55E8B95A624A}|CoffeeMatch.csproj|solutionrelative:models\\coffee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\acikh\\source\\repos\\CoffeeMatch\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\acikh\\source\\repos\\CoffeeMatch\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "wwwroot\\css\\site.css",
+              "ViewState": "AgIAACMAAAAAAAAAAAAswDsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-02-10T11:53:05.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\acikh\\source\\repos\\CoffeeMatch\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\acikh\\source\\repos\\CoffeeMatch\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T11:50:03.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Result.cshtml",
+              "DocumentMoniker": "C:\\Users\\acikh\\source\\repos\\CoffeeMatch\\Views\\Coffee\\Result.cshtml",
+              "RelativeDocumentMoniker": "Views\\Coffee\\Result.cshtml",
+              "ToolTip": "C:\\Users\\acikh\\source\\repos\\CoffeeMatch\\Views\\Coffee\\Result.cshtml",
+              "RelativeToolTip": "Views\\Coffee\\Result.cshtml",
+              "ViewState": "AgIAABMAAAAAAAAAAAAqwCgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-10T11:42:06.615Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\acikh\\source\\repos\\CoffeeMatch\\Views\\Coffee\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Coffee\\Index.cshtml",
+              "ToolTip": "C:\\Users\\acikh\\source\\repos\\CoffeeMatch\\Views\\Coffee\\Index.cshtml",
+              "RelativeToolTip": "Views\\Coffee\\Index.cshtml",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAIwB4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-10T11:41:11.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\acikh\\source\\repos\\CoffeeMatch\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\acikh\\source\\repos\\CoffeeMatch\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-10T11:36:36.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CoffeeController.cs",
+              "DocumentMoniker": "C:\\Users\\acikh\\source\\repos\\CoffeeMatch\\Controllers\\CoffeeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CoffeeController.cs",
+              "ToolTip": "C:\\Users\\acikh\\source\\repos\\CoffeeMatch\\Controllers\\CoffeeController.cs*",
+              "RelativeToolTip": "Controllers\\CoffeeController.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T11:35:37.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Coffee.cs",
+              "DocumentMoniker": "C:\\Users\\acikh\\source\\repos\\CoffeeMatch\\Models\\Coffee.cs",
+              "RelativeDocumentMoniker": "Models\\Coffee.cs",
+              "ToolTip": "C:\\Users\\acikh\\source\\repos\\CoffeeMatch\\Models\\Coffee.cs",
+              "RelativeToolTip": "Models\\Coffee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T11:34:41.977Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
